@@ -1,0 +1,9 @@
+task_id,title,type,sprint,priority,kpi,acceptance_criteria,product_name,brand,category,specs,keyword
+TASK-001,Reescrever descrição do sintetizador MS-1,product_description,1,P0,Conversão da página do produto,Cita o nome do produto;Inclui a palavra-chave;Sem especificações inventadas,Sintetizador MS-1,Exemplo Audio,Sintetizadores,37 teclas; oscilador analógico; sequenciador de 64 passos; saída MIDI,sintetizador analógico
+TASK-002,Meta title e description da página do MS-1,seo_meta,1,P0,CTR orgânico,Título até 60 caracteres;Descrição entre 120 e 160 caracteres,Sintetizador MS-1,Exemplo Audio,Sintetizadores,37 teclas; oscilador analógico,sintetizador analógico
+TASK-003,Alt text das fotos do MS-1,image_alt_text,1,P1,Acessibilidade e SEO de imagens,Até 125 caracteres;Descreve o produto,Sintetizador MS-1,Exemplo Audio,Sintetizadores,,
+TASK-004,FAQ da groovebox GB-8,faq,1,P1,Redução de dúvidas no WhatsApp,Pelo menos 3 perguntas;Respostas curtas,Groovebox GB-8,Exemplo Audio,Grooveboxes,8 trilhas; sampler; USB,groovebox
+TASK-005,Corrigir botão de compra cortado no mobile,ux_fix,1,P0,Conversão mobile,Botão visível em telas de 360px,,,,,
+TASK-006,Descrição da interface de áudio IA-2,product_description,2,P1,Conversão da página do produto,Cita o nome do produto;Inclui a palavra-chave,Interface de Áudio IA-2,Exemplo Audio,Interfaces de áudio,2 entradas; 24-bit/192 kHz; alimentação USB-C,interface de áudio
+TASK-007,Meta tags da categoria Grooveboxes,seo_meta,2,P2,CTR orgânico,Título até 60 caracteres;Descrição entre 120 e 160 caracteres,Grooveboxes,Exemplo Audio,Grooveboxes,produção sem computador; sampler e sequenciador,grooveboxes
+TASK-008,Alt text da interface IA-2,image_alt_text,2,P3,Acessibilidade,Até 125 caracteres,Interface de Áudio IA-2,Exemplo Audio,Interfaces de áudio,,

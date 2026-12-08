@@ -1,0 +1,2 @@
+# Only needed for LLM mode. The mock mode and tests use the standard library.
+anthropic>=0.40
